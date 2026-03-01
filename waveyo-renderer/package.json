@@ -1,0 +1,20 @@
+{
+  "name": "koishi-plugin-waveyo-renderer",
+  "description": "将长回复切分为真人般的连续短句，适配 OneBot 等协议",
+  "version": "0.0.1",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "chatbot",
+    "koishi",
+    "plugin"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.18.7"
+  }
+}
